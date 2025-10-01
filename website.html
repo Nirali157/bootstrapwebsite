@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organic Food</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        :root {
+            --bgcolor: #9dc86b;
+            --text-color: #9dc86b;
+        }
+
+        /* header */
+        .menu {
+            color: black;
+            position: relative;
+
+            &&:hover {
+                color: var(--text-color);
+            }
+
+            &&:hover::after {
+                visibility: visible;
+            }
+        }
+
+        .menu1:hover {
+            color: var(--text-color);
+            background-color: white;
+        }
+
+        .menu::after {
+            content: "";
+            background: url(Images/leave.png);
+            position: absolute;
+            top: -5px;
+            left: 20px;
+            width: 17px;
+            height: 13px;
+            visibility: hidden;
+        }
+
+
+        /* slider */
+        .index {
+            z-index: -1;
+
+            .slider {
+
+                position: absolute;
+                top: 160px;
+
+                .slidertitle {
+                    color: var(--text-color);
+                    font-size: 35px;
+                }
+
+                .slidersubtitle {
+                    font-size: 110px;
+                }
+
+                .sliderdetail {
+                    font-size: 20px;
+                }
+
+            }
+        }
+
+        /* fresh collection */
+        .fresh_collection {
+            margin-top: -100px;
+
+            .title {
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                text-align: center;
+                padding-top: 13px;
+
+                a {
+                    color: gray;
+                }
+            }
+        }
+
+        /* New Arrival */
+
+        .newarrival {
+            background: url(Images/new-arrivals-bg.jpg);
+            width: 100%;
+
+            .new_title {
+                text-align: center;
+                padding-top: 80px;
+                position: relative;
+
+                h2 {
+                    font-size: 50px;
+                }
+            }
+
+            h2::before {
+                content: "";
+                background: url(Images/title-decorator-left.png);
+                background-repeat: no-repeat;
+                background-position: center;
+                width: 100%;
+                height: 100%;
+                position: absolute;
+                top: -20px;
+                left: -80px;
+            }
+
+            h2::after {
+                content: "";
+                background: url(Images/title-decorator-right.png);
+                background-repeat: no-repeat;
+                background-position: center;
+                width: 90%;
+                height: 100%;
+                position: absolute;
+                top: -20px;
+                right: 0px;
+            }
+
+
+            .new_title::after {
+
+                content: "";
+                background: url(Images/title-decorator.png);
+                background-repeat: no-repeat;
+                background-position: center;
+                width: 100%;
+                height: 100%;
+                position: absolute;
+                top: -35px;
+                right: 0;
+            }
+
+            .card {
+                position: relative;
+
+                &&:hover .card-box-hover {
+                    height: 100%;
+                    visibility: visible;
+                }
+
+                &&:hover .card-body {
+                    color: white;
+                }
+
+                &&:hover del {
+                    color: white;
+                }
+
+                .card-body {
+                    text-align: center;
+
+                    .card-text {
+                        font-size: 30px;
+                    }
+
+                    del {
+                        color: rgb(241, 74, 74);
+                    }
+
+                    .btn {
+                        color: var(--text-color);
+                        border-color: var(--text-color);
+                        border-radius: 20px;
+                        padding: 5px 40px 8px 40px;
+                        font-size: 17px;
+                    }
+                }
+
+                .card-box-hover {
+                    background: var(--bgcolor);
+                    height: 0%;
+                    width: 100%;
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    opacity: 0.8;
+                    transition: 0.5s ease-in-out;
+                    visibility: hidden;
+
+                    .text {
+                        padding-left: 60px;
+                        padding-top: 200px;
+                        width: 100%;
+
+                        i {
+                            background-color: #5a4a3b;
+                            border-radius: 50%;
+                            height: 50px;
+                            width: 50px;
+                            color: #ffff;
+
+                            &&:hover {
+                                color: #5a4a3b;
+                                background-color: #ffff;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        /* deal of the day */
+        .dealday {
+            .new_title {
+                text-align: center;
+                padding-top: 80px;
+                position: relative;
+
+                h2 {
+                    font-size: 50px;
+                }
+            }
+
+            .new_title::after {
+                content: "";
+                background: url(Images/title-decorator.png);
+                background-repeat: no-repeat;
+                background-position: center;
+                width: 100%;
+                height: 100%;
+                position: absolute;
+                top: -35px;
+                right: 0;
+            }
+
+            h2::before {
+                content: "";
+                background: url(Images/title-decorator-left.png);
+                background-repeat: no-repeat;
+                background-position: center;
+                width: 100%;
+                height: 100%;
+                position: absolute;
+                top: -20px;
+                left: -80px;
+            }
+
+            h2::after {
+                content: "";
+                background: url(Images/title-decorator-right.png);
+                background-repeat: no-repeat;
+                background-position: center;
+                width: 90%;
+                height: 100%;
+                position: absolute;
+                top: -20px;
+                right: 0px;
+            }
+
+
+            .card {
+                position: relative;
+
+                .card-body {
+                    text-align: center;
+
+
+                }
+
+                .card-text {
+                    font-size: 27px;
+                    font-weight: 100;
+                    color: grey;
+                }
+
+                .btn {
+                    color: var(--text-color);
+                    border-color: var(--text-color);
+                    border-radius: 20px;
+                    padding: 5px 40px 8px 40px;
+                    font-size: 17px;
+
+                    &&:hover {
+                        background-color: var(--bgcolor);
+                        color: white;
+                    }
+                }
+            }
+
+        }
+
+
+        /*fresh paart */
+        .freshpart {
+            .card {
+                position: relative;
+
+                .cardbody {
+                    text-align: center;
+                    padding-top: 130px;
+
+                    .card-title {
+                        font-size: 90px;
+                        font-weight: 100;
+                        letter-spacing: 3px;
+                        color: var(--text-color);
+                    }
+
+                    .btn {
+                        color: var(--text-color);
+                        border-color: var(--text-color);
+                        border-width: 4px;
+                        padding: 8px 60px 8px 60px;
+                        font-size: 20px;
+                        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+                        background-color: #9dc86b57;
+
+                        &&:hover {
+                            background-color: var(--bgcolor);
+                            color: white;
+                        }
+                    }
+                }
+
+                .cardbody1 {
+                    text-align: center;
+                    padding-top: 200px;
+
+                    .card-title {
+                        font-weight: 100;
+                        font-size: 40px;
+                    }
+
+                    .btn1 {
+                        color: black;
+                        padding: 6px 30px 8px 30px;
+                        font-size: 17px;
+                        background-color: var(--bgcolor);
+                        text-decoration: none;
+
+                        &&:hover {
+                            background-color: white;
+                            color: black;
+                        }
+                    }
+                }
+
+                .card-text {
+                    font-size: 27px;
+                    font-weight: 100;
+                }
+            }
+        }
+
+        /* organic news */
+        .news {
+            position: relative;
+
+            .new_title {
+                text-align: center;
+                padding-top: 80px;
+                position: relative;
+
+                h2 {
+                    font-size: 50px;
+                }
+            }
+
+            .new_title::after {
+                content: "";
+                background: url(Images/title-decorator.png);
+                background-repeat: no-repeat;
+                background-position: center;
+                width: 100%;
+                height: 100%;
+                position: absolute;
+                top: -35px;
+                right: 0;
+            }
+
+            h2::before {
+                content: "";
+                background: url(Images/title-decorator-left.png);
+                background-repeat: no-repeat;
+                background-position: center;
+                width: 100%;
+                height: 100%;
+                position: absolute;
+                top: -20px;
+                left: -80px;
+            }
+
+            h2::after {
+                content: "";
+                background: url(Images/title-decorator-right.png);
+                background-repeat: no-repeat;
+                background-position: center;
+                width: 90%;
+                height: 100%;
+                position: absolute;
+                top: -20px;
+                right: 0px;
+            }
+
+            .cardbody1 {
+                padding-top: 50px;
+            }
+
+            .overlay {
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: rgba(35, 31, 27, 0.7);
+            }
+
+            .date {
+                color: var(--text-color);
+                font-size: 16px;
+                font-weight: 500;
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            }
+
+            .card-text {
+                font-size: 18px;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+        }
+
+        /* Footer */
+        .footer {
+            padding: 40px 0px;
+
+            .p,
+            h5,
+            span {
+                color: var(--text-color);
+            }
+
+            h5 {
+                font-weight: bold;
+                text-transform: uppercase;
+                font-size: 19px;
+                padding-bottom: 15px;
+
+            }
+
+            a {
+                color: #d6d0be;
+                line-height: 35px;
+                font-size: 17px;
+                text-decoration: none;
+            }
+
+            .instagram {
+
+
+                img {
+                    border: 4px solid white;
+                    /* margin-left: 3px; */
+                }
+            }
+
+            .social-icons i {
+                color: #d6d0be;
+                font-size: 17px;
+                padding-top: 10px;
+                margin-right: 30px;
+            }
+
+            .payment-methods img {
+                margin-right: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <nav class="navbar navbar-expand-xl bg-body-tertiary justify-content-end sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand p-2 " href="#">
+                <img src="Images/logo.png" class="img-fluid" width="90%" alt="">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+                <ul class="navbar-nav mb-1 mt-4 mb-lg-0 gap-3" style="font-size: 18px;">
+                    <li class="nav-item">
+                        <a class="nav-link menu" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link menu" href="#newarrival">New Arrival</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link menu" href="#organicfruit" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Organic Fruit <i class="fa-solid fa-caret-down"></i>
+                        </a>
+                        <ul class="dropdown-menu border-0">
+                            <li><a class="dropdown-item menu1" href="#organicfruit">Seasonal Fruits</a></li>
+                            <li><a class="dropdown-item menu1" href="#organicfruit">Dry Fruits</a></li>
+                            <li><a class="dropdown-item menu1" href="#organicfruit">Regular Fruits</a></li>
+                            <li><a class="dropdown-item menu1" href="#organicfruit">Exotics Fruits</a></li>
+                            <li><a class="dropdown-item menu1" href="#organicfruit">Imported Fruits</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link menu" href="#gallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link menu" href="#organicnews">Organic News</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link menu" href="#contact">Contact </a>
+                    </li>
+                </ul>
+                <form class="gap-1 pt-5" role="search">
+                    <button type="button"
+                        class="position-relative top-0 start-100 border-0 translate-middle btn btn-sm btn-primary rounded-pill"
+                        style="width: 3rem; height:3rem; background-color: var(--bgcolor); ">
+                        <i class="fa-solid fa-magnifying-glass fa-xl"></i>
+                    </button>
+                    <button type="button"
+                        class="position-relative top-0 start-100 border-0 translate-middle btn btn-sm btn-primary rounded-pill"
+                        style="width: 3rem; height:3rem; background-color: var(--bgcolor);">
+                        <i class="fa-solid fa-bag-shopping fa-xl"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Slider -->
+    <div id="carouselExampleCaptionsAutoplaying" class="carousel slide index" data-bs-ride="carousel">
+        <div class="carousel-inner" id="home">
+            <div class="carousel-item active ">
+                <img src="Images/slider-banner.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption slider d-none d-md-block  ">
+                    <h5 class="slidertitle">Natural Health Care Ingredientsa</h5>
+                    <h2 class="slidersubtitle">100% <span style="color: var(--text-color);">ORGANIC</span></h2>
+                    <p class="sliderdetail">Are they safer? More nutritious?</p>
+                </div>
+            </div>
+            <div class="carousel-item  ">
+                <img src="Images/slider-banner.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption slider d-none d-md-block ">
+                    <h5 class="slidertitle">Natural Health Care Ingredientsa</h5>
+                    <h2 class="slidersubtitle">100% <span style="color: var(--text-color);">ORGANIC</span></h2>
+                    <p class="sliderdetail">Are they safer? More nutritious?</p>
+                </div>
+            </div>
+            <div class="carousel-item ">
+                <img src="Images/slider-banner.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-caption slider d-none d-md-block ">
+                    <h5 class="slidertitle">Natural Health Care Ingredientsa</h5>
+                    <h2 class="slidersubtitle">100% <span style="color: var(--text-color);">ORGANIC</span></h2>
+                    <p class="sliderdetail">Are they safer? More nutritious?</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fresh Collection -->
+    <div class="container">
+        <div class="row fresh_collection">
+            <div class="col-sm-4">
+                <img src="Images/fresh-fruits-img.jpg" class="img-fluid" width="100%" alt="">
+                <div class="title">
+                    <h2 class="tit"> <span style="color: var(--text-color);">FRESH</span> FRUIT</h2>
+                    <a href="">VIEW COLLECTIONS</a>
+                </div>
+            </div>
+            <div class="col-sm-4">
+                <img src="Images/fresh-vegetables-img.jpg" class="img-fluid" width="100%" alt="">
+                <div class="title">
+                    <h2 class="tit"> <span style="color: var(--text-color);">FRESH </span>VEGATABLES</h2>
+                    <a href="">VIEW COLLECTIONS</a>
+                </div>
+            </div>
+            <div class="col-sm-4">
+                <img src="Images/organic-foods-img.jpg" class="img-fluid" width="100%" alt="">
+                <div class="title">
+                    <h2 class="tit"> <span style="color: var(--text-color);">ORGANIC </span> FOODS</h2>
+                    <a href="">VIEW COLLECTIONS</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- New arrival -->
+    <section class="newarrival mt-5" id="newarrival">
+        <div class="container">
+            <div class="row d-flex gap-3">
+                <div class="new_title mb-4">
+                    <h2><span style="color: var(--text-color);">NEW</span> ARRIVALS</h2>
+                </div>
+                <div class="card mb-5 mx-auto border-0" style="width: 18rem;">
+                    <img src="Images/new-arrivals-img-1.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Jessica Simpson Fruits</h5>
+                        <p class="card-text">$33.00 <del class="fs-6">$33.00</del>
+                        </p>
+                        <a href="#" class="btn">Buy Now</a>
+                    </div>
+
+                    <div class="card-box-hover">
+                        <div class="text">
+                            <i class="fa-regular fa-heart fa-lg pt-4 ps-3"></i>
+                            <i class="fa-regular fa-eye fa-lg pt-4 ps-3"></i>
+                            <i class="fa-solid fa-basket-shopping fa-lg pt-4 ps-3"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-5  mx-auto border-0" style="width: 18rem;">
+                    <img src="Images/new-arrivals-img-2.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Jessica Simpson Fruits</h5>
+                        <p class="card-text">$33.00 <del class="fs-6">$33.00</del>
+                        </p>
+                        <a href="#" class="btn">Buy Now</a>
+                    </div>
+                    <span
+                        class="position-absolute top-0 start-100 translate-middle badge rounded-circle pt-4 pb-4 ps-3 pe-3 fs-5 "
+                        style="background-color: #ed64a5; font-weight: 100; z-index: 1; ">
+                        SALE
+                    </span>
+
+                    <div class="card-box-hover">
+                        <div class="text">
+                            <i class="fa-regular fa-heart fa-lg pt-4 ps-3"></i>
+                            <i class="fa-regular fa-eye fa-lg pt-4 ps-3"></i>
+                            <i class="fa-solid fa-basket-shopping fa-lg pt-4 ps-3"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-5 mx-auto border-0" style="width: 18rem;">
+                    <img src="Images/new-arrivals-img-3.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Lee Uniforms Vegetables Short-Sleeve</h5>
+                        <p class="card-text">$33.00 <del class="fs-6">$33.00</del>
+                        </p>
+                        <a href="#" class="btn">Buy Now</a>
+                    </div>
+                    <div class="card-box-hover">
+                        <div class="text">
+                            <i class="fa-regular fa-heart fa-lg pt-4 ps-3"></i>
+                            <i class="fa-regular fa-eye fa-lg pt-4 ps-3"></i>
+                            <i class="fa-solid fa-basket-shopping fa-lg pt-4 ps-3"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-5 mx-auto border-0" style="width: 18rem;">
+                    <img src="Images/new-arrivals-img-4.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Lee Uniforms Vegetables Short-Sleeve</h5>
+                        <p class="card-text">$33.00 <del class="fs-6">$33.00</del>
+                        </p>
+                        <a href="#" class="btn">Buy Now</a>
+                    </div>
+                    <span
+                        class="position-absolute top-0 start-100 translate-middle badge rounded-circle pt-4 pb-4 ps-3 pe-3 fs-5"
+                        style="background-color: #fea249; font-weight: 100; z-index: 1;">
+                        NEW
+                        <span class="visually-hidden">unread messages</span>
+                    </span>
+                    <div class="card-box-hover">
+                        <div class="text">
+                            <i class="fa-regular fa-heart fa-lg pt-4 ps-3"></i>
+                            <i class="fa-regular fa-eye fa-lg pt-4 ps-3"></i>
+                            <i class="fa-solid fa-basket-shopping fa-lg pt-4 ps-3"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Deal of the day -->
+    <div class="container dealday" id="organicfruit">
+        <div class="row">
+            <div class="new_title mb-4">
+                <h2><span style="color: var(--text-color);">DEAL</span> OF THE DAY </h2>
+            </div>
+            <hr>
+            <nav aria-label="breadcrumb" class="d-flex justify-content-center">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item">all</li>
+                    <li class="breadcrumb-item">fruit</li>
+                    <li class="breadcrumb-item">vegatable</li>
+                </ol>
+            </nav>
+            <hr>
+
+            <div class="col-md-4">
+                <div class="card mx-auto border-0 border-bottom">
+                    <div class="row g-0">
+                        <div class="col-4 ">
+                            <img src="Images/deal-img-1.jpg" class="img-fluid" alt="...">
+                        </div>
+                        <div class="col-8">
+                            <div class="card-body ">
+                                <h5 class="card-title">Jessica Simpson Fruits</h5>
+                                <p class="card-text">$33.00 <del class="fs-6"
+                                        style="color: rgb(241, 74, 74);">$33.00</del></p>
+                                <a href="#" class="btn">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card  border-0 border-bottom">
+                    <div class="row g-0">
+                        <div class="col-4">
+                            <img src="Images/deal-img-2.jpg" class="img-fluid " alt="...">
+                        </div>
+                        <div class="col-8">
+                            <div class="card-body">
+                                <h5 class="card-title">Jessica Simpson Fruits</h5>
+                                <p class="card-text">$33.00 <del class="fs-6"
+                                        style="color: rgb(241, 74, 74);">$33.00</del></p>
+                                <a href="#" class="btn">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card border-0 border-bottom">
+                    <div class="row g-0">
+                        <div class="col-4">
+                            <img src="Images/deal-img-3.jpg" class="img-fluid" alt="...">
+                        </div>
+                        <div class="col-8">
+                            <div class="card-body">
+                                <h5 class="card-title">Jessica Simpson Fruits</h5>
+                                <p class="card-text">$33.00 <del class="fs-6"
+                                        style="color: rgb(241, 74, 74);">$33.00</del></p>
+                                <a href="#" class="btn">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-md-4">
+
+                <div class="card mx-auto border-0 ">
+                    <img src="Images/slider-bg-1.png" class="img-fluid " alt="">
+                    <div class="card-img-overlay" style="position: absolute;right: 0px; top: 60px; text-align: center;">
+                        <img src="Images/deal-img-7.png" class="img-fluid w-25" alt="...">
+                        <h5 class="card-title fs-6">Kensie Fruit's Wool Cocoon <br> CoatKensie Fruit</h5>
+                        <p class="card-text">$23.00 <del class="fs-6" style="color: rgb(241, 74, 74);">$12.00</del>
+                        </p>
+                        <a href="#" class="btn">Buy Now</a>
+                    </div>
+                </div>
+
+
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-3 border-0 border-bottom">
+                    <div class="row g-0">
+                        <div class="col-4">
+                            <img src="Images/deal-img-4.jpg" class="img-fluid" alt="...">
+                        </div>
+                        <div class="col-8">
+                            <div class="card-body">
+                                <h5 class="card-title">Jessica Simpson Fruits</h5>
+                                <p class="card-text">$33.00 <del class="fs-6"
+                                        style="color: rgb(241, 74, 74);">$33.00</del></p>
+                                <a href="#" class="btn">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card  border-0 border-bottom">
+                    <div class="row g-0">
+                        <div class="col-4">
+                            <img src="Images/deal-img-5.jpg" class="img-fluid" alt="...">
+                        </div>
+                        <div class="col-8">
+                            <div class="card-body">
+                                <h5 class="card-title">Jessica Simpson Fruits</h5>
+                                <p class="card-text">$33.00 <del class="fs-6"
+                                        style="color: rgb(241, 74, 74);">$33.00</del></p>
+                                <a href="#" class="btn">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card border-0 border-bottom">
+                    <div class="row g-0">
+                        <div class="col-4">
+                            <img src="Images/deal-img-6.jpg" class="img-fluid " alt="...">
+                        </div>
+                        <div class="col-8">
+                            <div class="card-body">
+                                <h5 class="card-title">Jessica Simpson Fruits</h5>
+                                <p class="card-text">$33.00 <del class="fs-6"
+                                        style="color: rgb(241, 74, 74);">$33.00</del></p>
+                                <a href="#" class="btn">Buy Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fresh Part -->
+    <div class="container freshpart" id="gallery">
+        <div class="row mt-5 mb-5">
+            <div class="col-lg-8 mb-2">
+                <div class="card text-bg-dark border-0">
+                    <img src="Images/fress-part-img.jpg" class="card-img" alt="..." style="height: 414px;">
+                    <div class="card-img-overlay cardbody">
+                        <h5 class="card-title"><span style="color: rgb(80, 207, 80);">FRESH </span>FRUITS</h5>
+                        <a href="#" class="btn">SHOP NOW</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card text-bg-dark border-0">
+                    <img src="Images/fress-part-img-1.jpg" class="card-img" alt="..." style="height: 414px;">
+                    <div class="card-img-overlay cardbody1">
+                        <h5 class="card-title">FREE SHIPPING</h5>
+                        <p class="card-text">WITH ORDER OVER $500</p>
+                        <a href="#" class="btn1">SHOP NOW</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Organic News -->
+    <div class="container-fluid news" id="organicnews">
+        <div class="row">
+            <div class="new_title mb-4">
+                <h2><span style="color: var(--text-color);">ORGANIC </span>NEWS </h2>
+            </div>
+            <div class="col-lg-3 col-sm-6">
+                <div class="card text-bg-dark border-0 mb-1">
+                    <img src="Images/organic-news-img-1.jpg" class=" img-fluid" alt="...">
+                    <div class="overlay"></div>
+                    <div class="card-img-overlay cardbody1">
+                        <h5 class="card-title date">MARCH 04, 2018</h5>
+                        <p class="card-text">QUICK DINNERS, HEALTHY RECIPES, AND MORE.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-sm-6">
+                <div class="card text-bg-dark border-0 mb-1">
+                    <img src="Images/organic-news-img-2.jpg" class="img-fluid" alt="...">
+                    <div class="overlay"></div>
+                    <div class="card-img-overlay cardbody1">
+                        <h5 class="card-title date">MARCH 04, 2018</h5>
+                        <p class="card-text">QUICK DINNERS, HEALTHY RECIPES, AND MORE.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-sm-6">
+                <div class="card text-bg-dark border-0 mb-1">
+                    <img src="Images/organic-news-img-3.jpg" class="img-responsive" alt="...">
+                    <div class="overlay"></div>
+                    <div class="card-img-overlay cardbody1">
+                        <h5 class="card-title date">MARCH 04, 2018</h5>
+                        <p class="card-text">QUICK DINNERS, HEALTHY RECIPES, AND MORE.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-sm-6">
+                <div class="card text-bg-dark border-0 ">
+                    <img src="Images/organic-news-img-4.jpg" class="img-responsive" alt="...">
+                    <div class="overlay"></div>
+                    <div class="card-img-overlay cardbody1">
+                        <h5 class="card-title date">MARCH 04, 2018</h5>
+                        <p class="card-text">QUICK DINNERS, HEALTHY RECIPES, AND MORE.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- Newsletter -->
+
+    <div class="container-fluid" style="background: url(Images/newsletter-bg.jpg); " id="contact">
+        <div class="row mt-5">
+
+            <h5 class="card-title pt-4 fs-1 text-light fw-light text-center pb-5">SIGN UP <span
+                    style="color: var(--text-color);">NEWSLETTER</span></h5>
+            <div class="col-md-1"></div>
+            <div class="col-md-5 gap-2 pb-4 ">
+                <input type="text" class="form-control" placeholder="Your Name">
+            </div>
+
+            <div class="col-md-5 pb-4">
+                <input type="email" class="form-control " placeholder="Your Email">
+            </div>
+            <div class="col-md-1"></div>
+            <div class="col-md-1"></div>
+            <div class="col-md-10 pb-4">
+                <input type="text" class="form-control " placeholder="Subject">
+            </div>
+            <div class="col-md-1"></div>
+            <div class="col-md-1"></div>
+            <div class="col-md-10 pb-5">
+                <textarea name="" id="" class="form-control" rows="5" placeholder="Message"></textarea>
+            </div>
+            <div class="col-md-1"></div>
+            <div class="col-md-1"></div>
+            <div class="col-md-10 pb-5 text-center">
+                <button type="button" class="btn text-light btn-lg rounded-5 ps-4 pe-4"
+                    style="background-color: var(--bgcolor);">Send Message</button>
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+
+    <!-- Brand -->
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 pt-5 pb-5 text-center ">
+                <img src="Images/brand-1.png" class="pe-5 ps-2 " alt="">
+                <img src="Images/brand-2.png" class="pe-5" alt="">
+                <img src="Images/brand-3.png" class="pe-5" alt="">
+                <img src="Images/brand-4.png" class="pe-5" alt="">
+                <img src="Images/brand-5.png" class="pe-5" alt="">
+                <img src="Images/brand-6.png" class="pe-5" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="container-fluid footer" style="background-image: url(Images/footer-bg.jpg); width: 100%;">
+        <div class="container ">
+            <div class="row">
+                <div class="col-lg-3 text-center">
+                    <img src="Images/footer-logo.png" class="img-fluid pb-4" alt="">
+                    <p class="p"><i class="fa fa-map-marker-alt pe-2"></i> Lorem Ipsum is dummy text of the printing
+                        type setting.</p>
+                    <p class="p"><i class="fa fa-phone pe-2"></i> (888) 888-8888</p>
+                    <p class="p"><i class="fa fa-envelope pe-2"></i> inquiry@organicfoodstore.com</p>
+                </div>
+                <div class="col-lg-2 text-center">
+                    <h5>Information</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Site Map</a></li>
+                        <li><a href="#">Search Terms</a></li>
+                        <li><a href="#">Advanced Search</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Suppliers</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 text-center">
+                    <h5>Style Advisor</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Your Account</a></li>
+                        <li><a href="#">Information</a></li>
+                        <li><a href="#">Addresses</a></li>
+                        <li><a href="#">Discount</a></li>
+                        <li><a href="#">Orders History</a></li>
+                        <li><a href="#">Additional Information</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 text-center">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Payment</a></li>
+                        <li><a href="#">Shipment</a></li>
+                        <li><a href="#">Where is my order?</a></li>
+                        <li><a href="#">Return policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3  instagram text-center">
+                    <h5>Instagram</h5>
+                    <div class="row">
+                        <div class="col-md-4 col-auto mb-2"><img src="Images/instagram-img-1.jpg" alt="Image 1"></div>
+                        <div class="col-md-4 col-auto mb-2"><img src="Images/instagram-img-2.jpg" alt="Image 2"></div>
+                        <div class="col-md-4 col-auto mb-2"><img src="Images/instagram-img-3.jpg" alt="Image 3"></div>
+                        <div class="col-md-4 col-auto mb-2"><img src="Images/instagram-img-4.jpg" alt="Image 4"></div>
+                        <div class="col-md-4 col-auto mb-2"><img src="Images/instagram-img-5.jpg" alt="Image 5"></div>
+                        <div class="col-md-4 col-auto mb-2"><img src="Images/instagram-img-6.jpg" alt="Image 6"></div>
+                    </div>
+                </div>
+            </div>
+            <hr style="color: white;">
+            <div class="row mt-4">
+                <div class="col-md-4 text-center lh-1 ">
+                    <p style="font-size: 15px; color: #d6d0be;">© Organic Foodstore <span>2018 All rights
+                            reserved</span> </p>
+                    <p style="font-size: 15px; color: #d6d0be;">Website designed & Developed by <span> NCode
+                            Technologies, Inc.</span></p>
+                </div>
+                <div class="col-md-4 text-center social-icons pb-3">
+                    <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://x.com/?lang=en"><i class="fab fa-twitter"></i></a>
+                    <a href="https://myaccount.google.com/"><i class="fab fa-google-plus-g"></i></a>
+                    <a href="https://in.pinterest.com/login/"><i class="fab fa-pinterest"></i></a>
+                    <a href="https://www.youtube.com/"> <i class="fab fa-youtube"></i></a>
+                </div>
+                <div class="col-md-4 text-center  text-md-end payment-methods">
+                    <img src="Images/card-1.png" alt="">
+                    <img src="Images/card-2.png" alt="">
+                    <img src="Images/card-3.png" alt="">
+                    <img src="Images/card-4.png" alt="">
+                </div>
+            </div>
+        </div>
+        <a href="#top"><i class="fas fa-caret-square-up  fs-1" style="color: #9dc86b;"></i></a>
+
+    </div>
+</body>
+
+</html>
